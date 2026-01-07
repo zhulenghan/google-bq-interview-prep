@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BQ Interview Prep - New Grad SWE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 侧边栏导航 -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>BQ Prep</h1>
+                <p>New Grad SWE</p>
+            </div>
+
+            <div class="legend">
+                <h3>图例说明</h3>
+                <div class="legend-item">
+                    <span class="tag tag-s">S</span> Situation 情境
+                </div>
+                <div class="legend-item">
+                    <span class="tag tag-t">T</span> Task 任务
+                </div>
+                <div class="legend-item">
+                    <span class="tag tag-a">A</span> Action 行动
+                </div>
+                <div class="legend-item">
+                    <span class="tag tag-r">R</span> Result 结果
+                </div>
+                <div class="legend-item">
+                    <span class="scoring-point">采分点</span> 面试官关注
+                </div>
+                <div class="legend-item">
+                    <span class="replaceable">[可替换]</span> 换成你的故事
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <div class="nav-category" data-category="general">
+                    <div class="nav-category-title">General Behavioral</div>
+                    <div class="nav-items" id="nav-general"></div>
+                </div>
+                <div class="nav-category" data-category="ambiguity">
+                    <div class="nav-category-title">Project & Ambiguity</div>
+                    <div class="nav-items" id="nav-ambiguity"></div>
+                </div>
+                <div class="nav-category" data-category="technical">
+                    <div class="nav-category-title">Technical & Role</div>
+                    <div class="nav-items" id="nav-technical"></div>
+                </div>
+                <div class="nav-category" data-category="mentoring">
+                    <div class="nav-category-title">Mentoring & Leadership</div>
+                    <div class="nav-items" id="nav-mentoring"></div>
+                </div>
+                <div class="nav-category" data-category="team">
+                    <div class="nav-category-title">Team Dynamics</div>
+                    <div class="nav-items" id="nav-team"></div>
+                </div>
+                <div class="nav-category" data-category="goals">
+                    <div class="nav-category-title">Goals & Manager</div>
+                    <div class="nav-items" id="nav-goals"></div>
+                </div>
+                <div class="nav-category" data-category="deadline">
+                    <div class="nav-category-title">Deadline & Process</div>
+                    <div class="nav-items" id="nav-deadline"></div>
+                </div>
+                <div class="nav-category" data-category="misc">
+                    <div class="nav-category-title">Miscellaneous</div>
+                    <div class="nav-items" id="nav-misc"></div>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- 主内容区 -->
+        <main class="main-content">
+            <header class="header">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="搜索问题...">
+                </div>
+                <div class="filter-tags">
+                    <button class="filter-btn active" data-filter="all">全部</button>
+                    <button class="filter-btn" data-filter="general">General</button>
+                    <button class="filter-btn" data-filter="ambiguity">Ambiguity</button>
+                    <button class="filter-btn" data-filter="technical">Technical</button>
+                    <button class="filter-btn" data-filter="mentoring">Mentoring</button>
+                    <button class="filter-btn" data-filter="team">Team</button>
+                    <button class="filter-btn" data-filter="goals">Goals</button>
+                    <button class="filter-btn" data-filter="deadline">Deadline</button>
+                    <button class="filter-btn" data-filter="misc">Misc</button>
+                </div>
+            </header>
+
+            <div class="questions-container" id="questions-container">
+                <!-- 问题卡片将通过JS动态加载 -->
+            </div>
+        </main>
+    </div>
+
+    <!-- 加载问题配置 -->
+    <script src="data/questions.js"></script>
+
+    <!-- 加载所有答案文件 -->
+    <script src="data/answers/general-01.js"></script>
+    <script src="data/answers/general-02.js"></script>
+    <script src="data/answers/general-03.js"></script>
+    <script src="data/answers/general-04.js"></script>
+    <script src="data/answers/general-05.js"></script>
+    <script src="data/answers/general-06.js"></script>
+    <script src="data/answers/general-07.js"></script>
+    <script src="data/answers/general-08.js"></script>
+    <script src="data/answers/general-09.js"></script>
+    <script src="data/answers/general-10.js"></script>
+    <script src="data/answers/general-11.js"></script>
+    <script src="data/answers/ambiguity-01.js"></script>
+    <script src="data/answers/ambiguity-02.js"></script>
+    <script src="data/answers/ambiguity-03.js"></script>
+    <script src="data/answers/ambiguity-04.js"></script>
+    <script src="data/answers/ambiguity-05.js"></script>
+    <script src="data/answers/technical-01.js"></script>
+    <script src="data/answers/technical-02.js"></script>
+    <script src="data/answers/technical-03.js"></script>
+    <script src="data/answers/technical-04.js"></script>
+    <script src="data/answers/technical-05.js"></script>
+    <script src="data/answers/technical-06.js"></script>
+    <script src="data/answers/technical-07.js"></script>
+    <script src="data/answers/mentoring-01.js"></script>
+    <script src="data/answers/mentoring-02.js"></script>
+    <script src="data/answers/mentoring-03.js"></script>
+    <script src="data/answers/mentoring-04.js"></script>
+    <script src="data/answers/mentoring-05.js"></script>
+    <script src="data/answers/team-01.js"></script>
+    <script src="data/answers/team-02.js"></script>
+    <script src="data/answers/team-03.js"></script>
+    <script src="data/answers/team-04.js"></script>
+    <script src="data/answers/team-05.js"></script>
+    <script src="data/answers/team-06.js"></script>
+    <script src="data/answers/team-07.js"></script>
+    <script src="data/answers/goals-01.js"></script>
+    <script src="data/answers/goals-02.js"></script>
+    <script src="data/answers/goals-03.js"></script>
+    <script src="data/answers/goals-04.js"></script>
+    <script src="data/answers/goals-05.js"></script>
+    <script src="data/answers/deadline-01.js"></script>
+    <script src="data/answers/deadline-02.js"></script>
+    <script src="data/answers/deadline-03.js"></script>
+    <script src="data/answers/deadline-04.js"></script>
+    <script src="data/answers/deadline-05.js"></script>
+    <script src="data/answers/misc-01.js"></script>
+    <script src="data/answers/misc-02.js"></script>
+    <script src="data/answers/misc-03.js"></script>
+    <script src="data/answers/misc-04.js"></script>
+    <script src="data/answers/misc-05.js"></script>
+    <script src="data/answers/misc-06.js"></script>
+
+    <!-- 主应用脚本 -->
+    <script src="app.js"></script>
+</body>
+</html>
